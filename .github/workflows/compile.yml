@@ -38,7 +38,7 @@ jobs:
       - name: Push PDF to Website
         run: |
           # Copy the off-campus resume directly into the root of the website repo
-          cp Savar_Resume_OffCampus.pdf website-repo/savar_resume.pdf
+          cp Savar_Resume_Campus.pdf website-repo/savar_resume.pdf
           
           cd website-repo
           git config user.name "github-actions[bot]"
