@@ -110,37 +110,41 @@
 %-----------EDUCATION-----------
 \section{Education}
   \resumeSubHeadingListStart
-\ifcampus
+%\ifcampus
     \resumeSubheadingCollege
       {Indian Institute of Technology, Madras}{Chennai, Tamil Nadu}
       {Bachelor of Technology in Electrical Engineering (CGPA: 7.23)}{2022 -- 2026}
     \resumeSubheadingSchool
       {Delhi Public School, Sector 19}{Faridabad, Haryana}
       {10th Boards (CBSE): 93.2\%, 12th Boards (CBSE): 93.4\%}{2020, 2022}
+\begin{comment}
 \else
     \resumeSubheadingCollege
       {Indian Institute of Technology, Madras}{Chennai, Tamil Nadu}
       {Bachelor of Technology in Electrical Engineering (CGPA: 7.23)}{2022 -- 2026}
 \fi
+\end{comment}
   \resumeSubHeadingListEnd
 
 %-----------SKILLS-----------
 \section{Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
-    \ifcampus
+    %\ifcampus
         \small{\item{
         \textbf{Languages}{: JavaScript, Python, C++, C, Bash, SQL} \\
         \textbf{Infra and Tools}{: Node.js, React, Vite, FastAPI, AWS (EC2), PostgreSQL, DynamoDB, Redis, Docker, Git, Linux} \\
         \textbf{Concepts and Protocols}{: OAuth 2.1, PKCE, JWT, SSO, SRP, RBAC, REST APIs, Multithreading} \\
         }}
-    \else
+    %\else
+         \begin{comment}
         \small{\item{
         \textbf{Languages}{: JavaScript, Python, C++, C, Bash, SQL} \\
         \textbf{Frameworks \& Tools}{: Node.js, React, Vite, FastAPI, Docker, Git, Linux} \\
         \textbf{Cloud \& Databases}{: AWS (EC2), DynamoDB, PostgreSQL, Redis} \\
         \textbf{Architecture \& Security}{: OAuth 2.1, PKCE, JWT, SSO, SRP, RBAC, REST APIs, Multithreading} \\
         }}
-    \fi
+         \end{comment}
+    %\fi
  \end{itemize}
 
 %-----------EXPERIENCE-----------
